@@ -1,50 +1,158 @@
+
 <div align="center">
 
-<img src="../assets/grab-the-tech-hero.gif" alt="Grab The Tech — animated community banner" width="100%">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=850&height=80&lines=GRAB+THE+TECH;HACK.+BUILD.+INNOVATE.;THE+FUTURE+IS+BUILT+TOGETHER." />
 
-# GRAB THE TECH
-### Hack · Build · Innovate
+### `> A COMMUNITY FOR THE NEXT GENERATION OF INNOVATORS`
 
-**A community for the next generation of developers, innovators and tech entrepreneurs.**
+<br/>
 
-[Website](https://grab-the-tech.netlify.app) · [Instagram](https://www.instagram.com/grabthetech.india/) · [LinkedIn](https://www.linkedin.com/company/grab-the-tech/) · [X](https://x.com/GrabTheTech)
+[![Community](https://img.shields.io/badge/COMMUNITY-GLOBAL-00E5FF?style=for-the-badge)](https://github.com/grab-the-tech)
+[![Focus](https://img.shields.io/badge/FOCUS-EMERGING_TECH-7B61FF?style=for-the-badge)](https://github.com/grab-the-tech)
+[![Open Source](https://img.shields.io/badge/OPEN_SOURCE-ENABLED-00FF9C?style=for-the-badge)](https://github.com/grab-the-tech)
+
+<br/>
+
+**We don't just explore technology. We build what comes next.**
 
 </div>
 
 ---
 
-## About Us
+## `01 / WHO WE ARE`
 
-GRAB THE TECH brings together curious minds who want to learn, build, compete and create meaningful technology. We create opportunities for students and developers through practical experiences, collaborative projects and community-led initiatives.
+GRAB THE TECH is a technology-driven community bringing together developers, innovators, problem-solvers and aspiring tech entrepreneurs.
 
-## What We Do
+We create opportunities for young minds to experiment, collaborate, compete and transform ideas into real-world solutions.
 
-- **Hackathons** — build real solutions, collaborate and compete.
-- **CTF Competitions** — explore cybersecurity through hands-on challenges.
-- **AI & Emerging Tech** — learn, experiment and build with new technologies.
-- **Workshops & Meetups** — share knowledge and connect with builders.
-- **Open Source** — collaborate on projects that create value for the community.
+Our vision is simple:
 
-## Our Mission
+> Build a generation that doesn't just consume technology — but creates it.
 
-To make technology, innovation and practical learning more accessible to young people — and help turn curious learners into confident builders.
+---
 
-## 2027 Roadmap
+## `02 / WHAT WE BUILD`
 
-- Grow a multi-city developer community.
-- Host more hackathons and Capture The Flag competitions.
-- Launch workshops, tech meetups and learning initiatives.
-- Build and support community-driven open-source projects.
-- Create more opportunities to collaborate with the wider tech ecosystem.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Get Involved
+### ⚡ HACKATHONS
+Building solutions, solving real-world problems and bringing innovative ideas to life.
 
-Whether you're a student, developer, designer, cybersecurity enthusiast, AI builder, mentor or partner — there's a place for you here.
+</td>
+<td width="50%" valign="top">
 
-**Learn. Build. Connect. Grow.**
+### 🔐 CTF COMPETITIONS
+Exploring cybersecurity, ethical hacking and technical problem-solving.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI & EMERGING TECH
+Exploring Artificial Intelligence, Machine Learning, automation and next-gen technologies.
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 OPEN SOURCE
+Creating, sharing and contributing to projects that make a difference.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 TECH EVENTS
+Organizing workshops, meetups, competitions and developer gatherings.
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 INNOVATION
+Connecting ambitious minds to turn ideas into impactful products and ventures.
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03 / OUR ECOSYSTEM`
+
+```text
+GRAB THE TECH
+│
+├── HACKATHONS
+│   └── Build. Compete. Innovate.
+│
+├── CYBERSECURITY
+│   └── CTFs & Security Challenges
+│
+├── ARTIFICIAL INTELLIGENCE
+│   └── AI / ML / GenAI / Automation
+│
+├── OPEN SOURCE
+│   └── Community Projects & Collaboration
+│
+├── EVENTS
+│   └── Workshops / Meetups / Tech Summits
+│
+└── COMMUNITY
+    └── Developers / Founders / Innovators
+```
+
+---
+
+## `04 / OUR MISSION`
+
+To create an ecosystem where talented individuals can:
+
+- Learn emerging technologies.
+- Build meaningful products.
+- Collaborate with developers worldwide.
+- Compete in challenging technical events.
+- Discover opportunities and grow together.
+- Become the next generation of technology leaders.
+
+---
+
+## `05 / THE 2027 VISION`
+
+| Initiative | Direction |
+|:---|:---|
+| Hackathons | National & international competitions |
+| CTFs | Cybersecurity challenges |
+| AI | AI innovation initiatives |
+| Community | Multi-city expansion |
+| Open Source | Developer-led projects |
+| Events | Workshops, meetups & summits |
+
+---
+
+## `06 / JOIN THE MOVEMENT`
 
 <div align="center">
 
-**Be a part of GRAB THE TECH.**
+### `THE FUTURE NEEDS BUILDERS. NOT SPECTATORS.`
+
+**Are you ready to build something extraordinary?**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/grab-the-tech)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/grabthetech.india)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/grab-the-tech)
+[![Website](https://img.shields.io/badge/WEBSITE-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://grab-the-tech.netlify.app)
+
+<br/>
+
+### `HACK  •  BUILD  •  INNOVATE  •  LEAD`
+
+**GRAB THE TECH © 2027**
+
+*Together for a smarter, stronger tomorrow.*
 
 </div>
